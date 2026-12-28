@@ -13,7 +13,84 @@ Musique, notifications, minuteurs et batterie, réunis au même endroit.
 
 </div>
 
-## Pilou suit votre journée
+<img src="images/bureau.webp" width="100%" alt="Un bureau Windows avec l'îlot, la barre des menus, des widgets et le Dock de Pilou">
+
+## L'îlot
+
+Il reste discret en haut de l'écran et s'agrandit quand il a quelque chose à montrer.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/musique-lecteur.webp" alt="Lecteur de musique dans l'îlot"></td>
+<td align="center" width="50%"><img src="images/notification.webp" alt="Notification d'un message dans l'îlot"></td>
+</tr>
+<tr>
+<td align="center"><b>Musique</b><br>Pochette, avancement et commandes, avec les titres suivants pour Spotify et Deezer</td>
+<td align="center"><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="images/minuteur.webp" alt="Réglage d'un minuteur de 40 minutes dans l'îlot"></td>
+<td align="center" width="50%"><img src="images/claude-taches.webp" alt="Trois tâches de Claude suivies dans l'îlot"></td>
+</tr>
+<tr>
+<td align="center"><b>Minuteur</b><br>Glissez la règle pour choisir la durée</td>
+<td align="center"><b>Claude Code</b><br>Toutes vos tâches en cours au même endroit</td>
+</tr>
+</table>
+
+## Claude travaille, l'îlot vous tient au courant
+
+Lancez une tâche dans Claude Code et faites autre chose : l'îlot affiche le temps écoulé, puis vous prévient au bon moment.
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="images/claude-travaille.webp" alt="L'îlot affiche Claude au travail depuis 4 minutes"></td>
+<td align="center" width="33%"><img src="images/claude-attend.webp" alt="L'îlot indique que Claude attend une réponse"></td>
+<td align="center" width="33%"><img src="images/claude-termine.webp" alt="L'îlot indique que Claude a terminé"></td>
+</tr>
+<tr>
+<td align="center"><b>Il travaille</b><br>Le temps passé, en direct</td>
+<td align="center"><b>Il vous attend</b><br>Une question ou une autorisation</td>
+<td align="center"><b>Il a fini</b><br>Avec la durée de la tâche</td>
+</tr>
+</table>
+
+À activer dans les Réglages, « Suivre le travail de Claude ». Rien ne quitte votre PC.
+
+## Le Dock
+
+<img src="images/dock.webp" width="100%" alt="Le Dock de Pilou, avec les icônes qui grossissent sous la souris">
+
+Vos apps, dossiers, fichiers et liens, ajoutés par glisser-déposer. Les icônes grossissent au passage de la souris, et le Dock peut se masquer tout seul.
+
+## La barre des menus
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/barre.webp" alt="Un menu personnalisé ouvert dans la barre"></td>
+<td align="center" width="50%"><img src="images/barre-panneau.webp" alt="Le panneau musique ouvert depuis la barre"></td>
+</tr>
+<tr>
+<td align="center"><b>Vos propres menus</b><br>Apps, sites, dossiers, actions et textes à copier</td>
+<td align="center"><b>Tout à portée de clic</b><br>Musique, son, Wi-Fi, Bluetooth, batterie, calendrier</td>
+</tr>
+</table>
+
+## Les widgets
+
+<img src="images/widgets.webp" width="100%" alt="Widgets de bureau : horloge, calendrier, météo, rappels, musique, processeur et stockage">
+
+Météo, calendrier, horloges, rappels, notes, photos ou état du PC, alignés automatiquement sur votre bureau.
+
+## L'écran de verrouillage
+
+<img src="images/verrouillage.webp" width="100%" alt="L'écran de verrouillage de Pilou, avec l'heure et des widgets">
+
+L'heure, vos widgets et votre musique, avec <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>.
+
+## Et Pilou dans tout ça ?
+
+Il vit dans l'îlot et réagit à ce qui se passe. Vous pouvez aussi le masquer.
 
 <table>
 <tr>
@@ -23,21 +100,14 @@ Musique, notifications, minuteurs et batterie, réunis au même endroit.
 <td align="center" width="25%"><img src="images/batterie.webp" alt="Pilou à plat, batterie faible"></td>
 </tr>
 <tr>
-<td align="center"><b>Musique</b><br>Le titre en cours, et les suivants avec Spotify et Deezer</td>
-<td align="center"><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
-<td align="center"><b>Concentration</b><br>Un minuteur toujours sous les yeux</td>
-<td align="center"><b>Batterie</b><br>Pilou fatigue quand elle est faible</td>
+<td align="center"><b>Musique</b><br>Il danse quand vous écoutez</td>
+<td align="center"><b>Notification</b><br>Il saute quand un message arrive</td>
+<td align="center"><b>Concentration</b><br>Il se concentre avec vous</td>
+<td align="center"><b>Batterie faible</b><br>Il fatigue avec votre PC</td>
 </tr>
 </table>
 
-## Et autour de l'îlot
-
-Tout est facultatif et se règle dans les Réglages.
-
-- **Dock et barre des menus** : vos apps, dossiers, fichiers et liens, ajoutés par glisser-déposer
-- **Menu des apps** : recherche, dossiers et rangement à la main
-- **Widgets de bureau** : météo, calendrier, horloges, rappels, notes, photos, état du PC
-- **Écran de verrouillage** : l'heure, vos widgets et la pochette en grand, avec <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>
+<sub>Images réalisées avec l'interface de Pilou et des données d'exemple. Le Dock, la barre des menus et les widgets sont facultatifs et s'activent dans les Réglages.</sub>
 
 ## Installation
 
