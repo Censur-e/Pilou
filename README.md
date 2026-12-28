@@ -2,7 +2,6 @@
 
 <img src="images/banniere.webp" width="100%" alt="Pilou, une petite mascotte turquoise en pixels, fait coucou dans l'îlot noir en haut de l'écran">
 
-<br><br>
 
 Pilou s'installe en haut de votre écran et réagit à ce qui se passe sur votre PC.<br>
 Musique, notifications, minuteurs et batterie, réunis au même endroit.
@@ -19,10 +18,10 @@ Musique, notifications, minuteurs et batterie, réunis au même endroit.
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="images/musique.webp" alt="Pilou danse avec un casque"><br><b>Musique</b><br>Le titre en cours, et les suivants avec Spotify et Deezer</td>
-<td align="center" width="25%"><img src="images/notif.webp" alt="Pilou saute avec une enveloppe"><br><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
-<td align="center" width="25%"><img src="images/focus.webp" alt="Pilou concentré avec un bandeau rouge"><br><b>Concentration</b><br>Un minuteur toujours sous les yeux</td>
-<td align="center" width="25%"><img src="images/batterie.webp" alt="Pilou à plat, batterie faible"><br><b>Batterie</b><br>Pilou fatigue quand elle est faible</td>
+<td align="center" valign="top" width="25%"><img src="images/musique.webp" alt="Pilou danse avec un casque"><br><b>Musique</b><br>Le titre en cours, et les suivants avec Spotify et Deezer</td>
+<td align="center" valign="top" width="25%"><img src="images/notif.webp" alt="Pilou saute avec une enveloppe"><br><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
+<td align="center" valign="top" width="25%"><img src="images/focus.webp" alt="Pilou concentré avec un bandeau rouge"><br><b>Concentration</b><br>Un minuteur toujours sous les yeux</td>
+<td align="center" valign="top" width="25%"><img src="images/batterie.webp" alt="Pilou à plat, batterie faible"><br><b>Batterie</b><br>Pilou fatigue quand elle est faible</td>
 </tr>
 </table>
 
