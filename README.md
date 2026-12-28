@@ -84,7 +84,7 @@ Météo, calendrier, horloges, rappels, notes, photos ou état du PC, alignés a
 
 ## L'écran de verrouillage
 
-<img src="images/verrouillage.webp" width="100%" alt="L'écran de verrouillage de Pilou, avec l'heure et des widgets">
+<img src="images/ecran-verrouille.webp" width="100%" alt="L'écran de verrouillage de Pilou, avec l'heure et des widgets">
 
 L'heure, vos widgets et votre musique, avec <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>.
 
