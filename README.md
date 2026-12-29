@@ -22,7 +22,7 @@ Il reste discret en haut de l'écran et s'agrandit quand il a quelque chose à m
 <table>
 <tr>
 <td align="center" width="50%"><img src="images/musique-lecteur.webp" alt="Lecteur de musique dans l'îlot"></td>
-<td align="center" width="50%"><img src="images/notification.webp" alt="Notification d'un message dans l'îlot"></td>
+<td align="center" width="50%"><img src="images/notification-message.webp" alt="Notification d'un message dans l'îlot"></td>
 </tr>
 <tr>
 <td align="center"><b>Musique</b><br>Pochette, commandes et paroles synchronisées, avec les titres suivants pour Spotify et Deezer</td>
