@@ -3,7 +3,7 @@
 <img src="images/banniere.webp" width="100%" alt="Pilou, une petite mascotte turquoise en pixels, fait coucou dans l'îlot noir en haut de l'écran">
 
 Pilou s'installe en haut de votre écran et réagit à ce qui se passe sur votre PC.<br>
-Musique, notifications, minuteurs et batterie, réunis au même endroit.
+Musique, notifications, appels Discord, minuteurs et partage de fichiers, réunis au même endroit.
 
 <br>
 
@@ -25,22 +25,56 @@ Il reste discret en haut de l'écran et s'agrandit quand il a quelque chose à m
 <td align="center" width="50%"><img src="images/notification.webp" alt="Notification d'un message dans l'îlot"></td>
 </tr>
 <tr>
-<td align="center"><b>Musique</b><br>Pochette, avancement et commandes, avec les titres suivants pour Spotify et Deezer</td>
+<td align="center"><b>Musique</b><br>Pochette, commandes et paroles synchronisées, avec les titres suivants pour Spotify et Deezer</td>
 <td align="center"><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
 </tr>
 <tr>
 <td align="center" width="50%"><img src="images/minuteur.webp" alt="Réglage d'un minuteur de 40 minutes dans l'îlot"></td>
-<td align="center" width="50%"><img src="images/claude-taches.webp" alt="Trois tâches de Claude suivies dans l'îlot"></td>
+<td align="center" width="50%"><img src="images/antigravity-taches.webp" alt="Des tâches de Claude et d'Antigravity suivies ensemble dans l'îlot"></td>
 </tr>
 <tr>
 <td align="center"><b>Minuteur</b><br>Glissez la règle pour choisir la durée</td>
-<td align="center"><b>Claude Code</b><br>Toutes vos tâches en cours au même endroit</td>
+<td align="center"><b>Claude et Antigravity</b><br>Toutes vos tâches en cours au même endroit</td>
 </tr>
 </table>
 
-## Claude travaille, l'îlot vous tient au courant
+Il garde aussi l'historique du presse-papiers, affiche votre agenda Google, Outlook ou iCloud, et signale quand le micro ou la caméra sont utilisés.
 
-Lancez une tâche dans Claude Code et faites autre chose : l'îlot affiche le temps écoulé, puis vous prévient au bon moment.
+## Partager et convertir des fichiers
+
+Déposez un fichier sur l'îlot, puis choisissez quoi en faire.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/partage.webp" alt="Un QR code dans l'îlot pour envoyer une vidéo au téléphone"></td>
+<td align="center" width="50%"><img src="images/conversion.webp" alt="Une vidéo déposée dans l'îlot, avec les conversions proposées"></td>
+</tr>
+<tr>
+<td align="center"><b>Partager</b><br>Un QR code pour votre téléphone, un lien temporaire pour vos amis</td>
+<td align="center"><b>Convertir</b><br>Vidéos, images, sons et PDF, en un clic</td>
+</tr>
+</table>
+
+En Wi-Fi, les fichiers restent sur votre réseau, et le téléphone peut aussi en envoyer vers le PC. Le lien Internet passe par les serveurs de Cloudflare, seulement si vous l'activez, et « Terminer » le coupe aussitôt.
+
+## Discord dans l'îlot
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/discord-vocal.webp" alt="Un appel Discord dans l'îlot, avec les participants et les commandes"></td>
+<td align="center" width="50%"><img src="images/discord-salons.webp" alt="La liste des salons vocaux dans l'îlot"></td>
+</tr>
+<tr>
+<td align="center"><b>L'appel en cours</b><br>Qui parle, le micro, le son et la durée</td>
+<td align="center"><b>Les salons</b><br>Passez de l'un à l'autre sans ouvrir Discord</td>
+</tr>
+</table>
+
+Le micro, le son et la durée marchent sans rien configurer. Les participants, le volume de chacun et les salons sont en bêta : il faut relier votre propre application Discord dans les Réglages.
+
+## Claude et Antigravity travaillent, l'îlot vous tient au courant
+
+Lancez une tâche dans Claude Code ou Antigravity et faites autre chose : l'îlot affiche le temps écoulé, puis vous prévient au bon moment.
 
 <table>
 <tr>
@@ -55,7 +89,7 @@ Lancez une tâche dans Claude Code et faites autre chose : l'îlot affiche le te
 </tr>
 </table>
 
-À activer dans les Réglages, « Suivre le travail de Claude ». Rien ne quitte votre PC.
+À activer dans les Réglages, « Claude et Antigravity ». Le suivi ne quitte pas votre PC. En option, répondez aux questions de Claude directement depuis l'îlot.
 
 ## Le Dock
 
@@ -90,7 +124,7 @@ L'heure, vos widgets et votre musique, avec <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <
 
 ## Et Pilou dans tout ça ?
 
-Il vit dans l'îlot et réagit à ce qui se passe. Vous pouvez aussi le masquer.
+Il vit dans l'îlot, réagit à ce qui se passe et aime les caresses. Vous pouvez aussi le masquer.
 
 <table>
 <tr>
@@ -107,13 +141,27 @@ Il vit dans l'îlot et réagit à ce qui se passe. Vous pouvez aussi le masquer.
 </tr>
 </table>
 
+Choisissez sa couleur et sa tenue, ou laissez-le s'habiller selon la saison.
+
+<img src="images/tenues.webp" width="100%" alt="Six Pilou de couleurs différentes, avec couronne, chapeau de sorcier, fleur, haut-de-forme et lunettes">
+
+## Des réglages clairs
+
+<img src="images/reglages.webp" width="100%" alt="La fenêtre des Réglages de Pilou, ouverte sur la mascotte et ses tenues">
+
+Une recherche, des aperçus en direct et un bouton pour annuler la dernière modification. Vous y trouverez aussi :
+
+- des profils Habituel, Travail, Jeu et Soirée, qui retiennent chacun leurs réglages ;
+- des plugins, comme un Pomodoro ou une calculatrice, qui n'accèdent à Internet qu'avec votre accord ;
+- la langue : français ou anglais (*Pilou is also available in English*).
+
 <sub>Images réalisées avec l'interface de Pilou et des données d'exemple. Le Dock, la barre des menus et les widgets sont facultatifs et s'activent dans les Réglages.</sub>
 
 ## Installation
 
 1. Téléchargez [**PilouSetup.exe**](https://github.com/Censur-e/Pilou/releases/latest/download/PilouSetup.exe).
 2. Ouvrez-le et suivez l'emménagement de Pilou.
-3. C'est tout : vous pouvez supprimer le fichier, Pilou se met ensuite à jour tout seul.
+3. C'est tout : vous pouvez supprimer le fichier, Pilou vous propose ensuite les mises à jour.
 
 <details>
 <summary>Windows affiche un avertissement à l'ouverture</summary>
@@ -145,4 +193,4 @@ Ouvrez les Paramètres de Windows, **Applications**, **Applications installées*
 
 <br>
 
-<div align="center"><sub>Projet indépendant, sans lien avec Apple.</sub></div>
+<div align="center"><sub>Projet indépendant, sans lien avec Apple, Discord, Anthropic ou Google.</sub></div>
