@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Poser une question
+    url: https://github.com/Censur-e/Pilou/discussions
+    about: Aide, réglages et discussions autour de Pilou.
+  - name: Signaler une faille de sécurité
+    url: https://github.com/Censur-e/Pilou/security/advisories/new
+    about: En privé, pour ne pas exposer les autres utilisateurs.

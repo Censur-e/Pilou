@@ -1,0 +1,25 @@
+name: Proposer une idée
+description: Une nouveauté ou une amélioration (English welcome)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Quel est le besoin ?
+      description: Ce que vous cherchez à faire, et ce qui vous gêne aujourd'hui.
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+      description: Un croquis ou un exemple est le bienvenu.
+    validations:
+      required: true
+  - type: checkboxes
+    id: recherche
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: J'ai vérifié que l'idée n'a pas déjà été proposée.
+          required: true

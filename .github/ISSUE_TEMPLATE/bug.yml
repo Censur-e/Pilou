@@ -1,0 +1,67 @@
+name: Signaler un bug
+description: Quelque chose ne marche pas comme prévu (English welcome)
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps d'écrire. Ce ticket est public : retirez vos informations personnelles des textes et des captures.
+        Pour une faille de sécurité, passez plutôt par un [signalement privé](https://github.com/Censur-e/Pilou/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Version de Pilou
+      description: Visible dans Réglages, Mise à jour.
+      placeholder: "1.22.1"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version de Windows
+      description: Touche Windows + R, puis `winver`.
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: dropdown
+    id: zone
+    attributes:
+      label: Partie concernée
+      options:
+        - Îlot
+        - Musique
+        - Notifications et téléphone
+        - Discord
+        - Partage et conversion de fichiers
+        - Dock, barre des menus ou menu des apps
+        - Widgets
+        - Alt + Tab
+        - Écran verrouillé
+        - Claude et Antigravity
+        - Demande à Pilou
+        - Plugins
+        - Installation ou mise à jour
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: bug
+    attributes:
+      label: Que se passe-t-il ?
+      description: Dites aussi ce que vous attendiez. Une capture aide beaucoup.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Comment le reproduire ?
+      placeholder: |
+        1. Ouvrir…
+        2. Cliquer sur…
+    validations:
+      required: true
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Autres détails
+      description: Collez le diagnostic (Réglages, Général, Diagnostic, Copier) après l'avoir relu. Citez aussi les autres programmes qui modifient le bureau.

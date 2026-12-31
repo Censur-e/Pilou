@@ -10,6 +10,10 @@ Musique, notifications, appels Discord, minuteurs et partage de fichiers, réuni
 [![Télécharger pour Windows 11](https://img.shields.io/badge/T%C3%A9l%C3%A9charger_pour_Windows_11-5140cf?style=for-the-badge)](https://github.com/Censur-e/Pilou/releases/latest/download/PilouSetup.exe)
 
 [![Version](https://img.shields.io/github/v/release/Censur-e/Pilou?label=version&color=22a3b0)](https://github.com/Censur-e/Pilou/releases/latest)
+[![Windows 11](https://img.shields.io/badge/Windows-11-5140cf)](#installation)
+[![Gratuit](https://img.shields.io/badge/prix-gratuit-22a3b0)](LICENSE.md)
+
+[Fonctions](#lîlot) · [Installation](#installation) · [Nouveautés](https://github.com/Censur-e/Pilou/releases) · [Confidentialité](CONFIDENTIALITE.md) · [Aide](#une-question-un-bug-) · [English](README.en.md)
 
 </div>
 
@@ -26,7 +30,7 @@ Il reste discret en haut de l'écran et s'agrandit quand il a quelque chose à m
 </tr>
 <tr>
 <td align="center"><b>Musique</b><br>Pochette, commandes et paroles synchronisées, avec les titres suivants pour Spotify et Deezer</td>
-<td align="center"><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté</td>
+<td align="center"><b>Notifications</b><br>Celles de votre téléphone, via Mobile connecté ou en direct par Bluetooth (bêta)</td>
 </tr>
 <tr>
 <td align="center" width="50%"><img src="images/minuteur.webp" alt="Réglage d'un minuteur de 40 minutes dans l'îlot"></td>
@@ -153,11 +157,13 @@ Une recherche, des aperçus en direct et un bouton pour annuler la dernière mod
 
 - des profils Habituel, Travail, Jeu et Soirée, qui retiennent chacun leurs réglages ;
 - des plugins, comme un Pomodoro ou une calculatrice, qui n'accèdent à Internet qu'avec votre accord ;
-- la langue : français ou anglais (*Pilou is also available in English*).
+- la langue : français ou anglais ([*read this page in English*](README.en.md)).
 
 <sub>Images réalisées avec l'interface de Pilou et des données d'exemple. Le Dock, la barre des menus et les widgets sont facultatifs et s'activent dans les Réglages.</sub>
 
 ## Installation
+
+Il vous faut un PC sous Windows 11. Pilou est gratuit.
 
 1. Téléchargez [**PilouSetup.exe**](https://github.com/Censur-e/Pilou/releases/latest/download/PilouSetup.exe).
 2. Ouvrez-le et suivez l'emménagement de Pilou.
@@ -168,6 +174,22 @@ Une recherche, des aperçus en direct et un bouton pour annuler la dernière mod
 <br>
 
 L'installateur n'est pas signé, SmartScreen peut donc le signaler. Si vous l'avez bien téléchargé depuis cette page, choisissez **Informations complémentaires**, puis **Exécuter quand même**.
+
+</details>
+
+<details>
+<summary>Vérifier le fichier téléchargé</summary>
+<br>
+
+Comparez son empreinte SHA-256 à celle affichée sur la page de la [dernière version](https://github.com/Censur-e/Pilou/releases/latest). La commande est dans [SECURITY.md](SECURITY.md#vérifier-linstallateur).
+
+</details>
+
+<details>
+<summary>Relier un téléphone Android (bêta)</summary>
+<br>
+
+Installez [**Pilou.apk**](https://github.com/Censur-e/Pilou/releases/latest/download/Pilou.apk) sur le téléphone, puis activez « Android en direct » dans Réglages, **Notifications**.
 
 </details>
 
@@ -189,8 +211,11 @@ Ouvrez les Paramètres de Windows, **Applications**, **Applications installées*
 
 ## Une question, un bug ?
 
-[Ouvrez un ticket](https://github.com/Censur-e/Pilou/issues) en indiquant votre version de Pilou. Les nouveautés sont listées dans les [versions](https://github.com/Censur-e/Pilou/releases).
+- **Un bug :** [remplissez le formulaire](https://github.com/Censur-e/Pilou/issues/new?template=bug.yml) avec votre version de Pilou.
+- **Une idée :** [proposez-la ici](https://github.com/Censur-e/Pilou/issues/new?template=idee.yml).
+- **Une question :** [ouvrez une discussion](https://github.com/Censur-e/Pilou/discussions).
+- **Une faille de sécurité :** [signalez-la en privé](SECURITY.md).
 
 <br>
 
-<div align="center"><sub>Projet indépendant, sans lien avec Apple, Discord, Anthropic ou Google.</sub></div>
+<div align="center"><sub>© 2026 Censure · <a href="LICENSE.md">Licence</a> · <a href="CONFIDENTIALITE.md">Confidentialité</a> · <a href="CONTRIBUTING.md">Participer</a><br>Projet indépendant, sans lien avec Apple, Discord, Anthropic ou Google.</sub></div>
